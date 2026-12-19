@@ -57,7 +57,8 @@ export const SITE = {
   faviconUrl: r2img(images.favicon),
   brandLogoWidth: 1500,
   brandLogoHeight: 675,
-  ogImage: r2img(images.hero),
+  // og:image must be JPG/PNG 1200x630 — iMessage etc. don't render AVIF/WebP share images.
+  ogImage: r2img("og.jpg"),
 
   businessHours: "Call for hours",
 
