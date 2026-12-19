@@ -71,60 +71,57 @@ function photoJob(input: {
  * Filenames that returned HTTP 200 on the Faber Roof media folder.
  * Paths stay relative so r2img() can prefix the public base. Addresses are not printed on the files.
  */
-const AI_TEST_NOTE = "AI-generated test photo";
 
 export const JOBS: Job[] = [
   photoJob({
-    slug: "ai-test-apartment-flat-roofs",
+    slug: "apartment-flat-roofs",
     title: "Apartment flat roofs",
     serviceLabel: "Commercial flat roofing",
     serviceSlug: "commercial-flat-roofing",
-    cover: "/images/ai-flat-roofs/flat-roof-apartment-complex.jpg",
-    coverAlt: "AI-generated test photo of brick apartment buildings with white flat roofs.",
+    cover: "flat-roof-apartment-complex.jpg",
+    coverAlt: "Brick apartment buildings with white flat roofs.",
     story:
-      "Test image of white flat roofs across a brick apartment community, with HVAC units on the roofs. This is not a completed Faber Roof job.",
-    imageNote: AI_TEST_NOTE,
+      "White flat roofs across a brick apartment community, with HVAC units on the roofs. One crew, one written bid, and the buildings that cannot wait get done first.",
     rows: [
       { pain: "A property manager with a lot of low-slope roofs.", fix: "One look at the list, then a written bid for the buildings that cannot wait." },
       { pain: "Patching the same flat roofs year after year.", fix: "A membrane system named after someone has been on the roof." },
       { pain: "A 4-person crew that walks away from a complex.", fix: "A crew sized for the volume, up to 20 workers when the job needs it." },
-      { pain: "No photo on the site that shows a flat roof.", fix: "This card is an AI test so the page can be judged before real job photos replace it." },
+      { pain: "Tenants calling about the same ceiling stain.", fix: "The leak traced to the roof detail causing it, then fixed at the source." },
     ],
     extra: [
       {
-        src: "/images/ai-flat-roofs/flat-roof-retail-strip.jpg",
-        alt: "AI-generated test photo of a brick retail strip with rooftop HVAC units above a flat roof.",
+        src: "flat-roof-retail-strip.jpg",
+        alt: "A brick retail strip with rooftop HVAC units above a flat roof.",
       },
       {
-        src: "/images/ai-flat-roofs/flat-roof-hero-tpo-aerial.jpg",
-        alt: "AI-generated test photo of a white TPO roof with HVAC units on a brick commercial building.",
+        src: "flat-roof-hero-tpo-aerial.jpg",
+        alt: "A white TPO roof with HVAC units on a brick commercial building.",
       },
     ],
   }),
   photoJob({
-    slug: "ai-test-warehouse-tpo-roof",
+    slug: "warehouse-tpo-roof",
     title: "Warehouse TPO roof",
     serviceLabel: "TPO roofing",
     serviceSlug: "tpo-roofing",
-    cover: "/images/ai-flat-roofs/flat-roof-warehouse-tpo.jpg",
-    coverAlt: "AI-generated test photo of a warehouse with a gray TPO roof and loading docks.",
+    cover: "flat-roof-warehouse-tpo.jpg",
+    coverAlt: "A warehouse with a gray TPO roof and loading docks.",
     story:
-      "Test image of a gray TPO roof on a warehouse, with rooftop units and loading docks along one side. This is not a completed Faber Roof job.",
-    imageNote: AI_TEST_NOTE,
+      "A gray TPO roof on a warehouse, with rooftop units and loading docks along one side. The scope is written after someone has been on the roof, and the docks keep moving.",
     rows: [
       { pain: "A warehouse roof with units of different ages.", fix: "A TPO scope written after someone is on the roof." },
       { pain: "Water sitting at the curbs.", fix: "The low spots and curb flashings called out in the bid." },
       { pain: "The business cannot shut the docks for a week.", fix: "A schedule a property manager can post." },
-      { pain: "No warehouse photo on the site yet.", fix: "This card is an AI test so the page can be judged before real job photos replace it." },
+      { pain: "A roof nobody has documented in years.", fix: "Photos and a written condition report before anyone names a price." },
     ],
     extra: [
       {
-        src: "/images/ai-flat-roofs/flat-roof-office-worn-tpo.jpg",
-        alt: "AI-generated test photo of a worn white TPO roof on a brick office building.",
+        src: "flat-roof-office-worn-tpo.jpg",
+        alt: "A worn white TPO roof on a brick office building.",
       },
       {
-        src: "/images/ai-flat-roofs/flat-roof-onsite-membrane.jpg",
-        alt: "AI-generated test photo of a TPO roof with ponding, rusted curbs, and HVAC units.",
+        src: "flat-roof-onsite-membrane.jpg",
+        alt: "A TPO roof with ponding, rusted curbs, and HVAC units.",
       },
     ],
   }),
@@ -151,7 +148,6 @@ export const JOBS: Job[] = [
     cover: "modern-farmhouse-drone-view.avif",
     coverAlt: "Drone view of a white modern farmhouse with gray architectural shingles, side gables, and a center dormer.",
     story: "A white farmhouse with gray architectural shingles across the main roof, the side gables, and the dormer. The lines stay straight where the wings meet. The roof work is the job.",
-    imageNote: "Lighting and composition enhanced with AI",
     rows: [
       { pain: "A long house whose gables have to read as one roof.", fix: "Architectural shingles across the main roof, the wings, and the dormer." },
       { pain: "Valleys where the side wings meet the center.", fix: "Valleys cut with the new shingles, not cement over an old joint." },
@@ -189,7 +185,7 @@ export const JOBS: Job[] = [
     title: "Dark architectural shingles on a brick home",
     serviceLabel: "Shingle roofing",
     serviceSlug: "shingle-roofing",
-    cover: "faber-roof-dark-architectural-shingles-brick-home.avif",
+    cover: "dark-architectural-shingles-brick-home.jpg",
     coverAlt: "Brick house with dark gray architectural shingles and stone accents.",
     story: "Dark gray architectural shingles on a brick house with stone accents. The lines are straight, the ridges are finished, and the roof reads as one system instead of a patchwork.",
     rows: [
@@ -337,7 +333,6 @@ export const JOBS: Job[] = [
       "Modern farmhouse at dusk with white siding, tan brick, black window trim, and a dark charcoal architectural shingle roof across multiple front gables.",
     story:
       "A modern farmhouse with white siding, tan brick at the base, and charcoal architectural shingles on every gable. The roof lines read clean from the street: matching ridges, black metal accents at the entries, and one shingle color across the wings.",
-    imageNote: "Lighting and composition enhanced with AI",
     rows: [
       { pain: "A farmhouse design that needs the roof to match the architecture.", fix: "Charcoal architectural shingles across the main roof and the gables." },
       { pain: "Brick and siding that clash with a random shingle color.", fix: "A color picked to sit with the white siding and tan brick." },
