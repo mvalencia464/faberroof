@@ -10,6 +10,10 @@ export function cloudflareRedirects() {
     "/service-areas /areas 301",
     "/services/concrete /services/commercial-flat-roofing 301",
     `/photos ${PHOTO_UPLOAD_URL} 302`,
+    "/jobs/ai-test-apartment-flat-roofs /jobs/apartment-flat-roofs/ 301",
+    "/jobs/ai-test-apartment-flat-roofs/ /jobs/apartment-flat-roofs/ 301",
+    "/jobs/ai-test-warehouse-tpo-roof /jobs/warehouse-tpo-roof/ 301",
+    "/jobs/ai-test-warehouse-tpo-roof/ /jobs/warehouse-tpo-roof/ 301",
     "",
   ].join("\n");
 }
